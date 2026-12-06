@@ -8,7 +8,7 @@ help desk tasks.
 ## What I Did
 - Installed Active Directory Domain Services and created a domain controller
 - Created Organizational Units, user accounts, and security groups
-- Practiced password resets, account disable/enable, unlocks, and group changes
+- Practiced password resets, account disable/enable, and group changes
 
 ## Screenshots
 ![VM Overview](Azure Virtual Machine Overview.png)
