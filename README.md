@@ -11,8 +11,7 @@ help desk tasks.
 - Practiced password resets, account disable/enable, and group changes
 
 ## Screenshots
-![VM Overview](active-directory-homelab
-/Azure Virtual Machine Overview.png)
+![VM Overview](active-directory-homelab/Azure Virtual Machine Overview.png)
 
 ![Local Server](ActiveDirectory Local Server#2.png)
 
