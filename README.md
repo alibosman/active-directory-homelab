@@ -13,29 +13,29 @@ help desk tasks.
 ## Screenshots
 ![VM Overview](Azure%20Virtual%20Machine%20Overview.png)
 
-![Local Server](ActiveDirectory Local Server#2.png)
+![Local Server](ActiveDirectory%20Local%20Server#2.png)
 
-![Domain Name System](ActiveDirectoryHomelab #3 DNS.png)
+![Domain Name System](ActiveDirectoryHomelab%20#3%20DNS.png)
 
-![Forest](ActiveDirectoryHomelab #4 Forest.png)
+![Forest](ActiveDirectoryHomelab%20#4%20Forest.png)
 
-![OU structure](ActiveDirectoryHomelab #5 OrganizationalUnit.png)
+![OU structure](ActiveDirectoryHomelab%20#5%20OrganizationalUnit.png)
 
-![User accounts](ActiveDirectoryHomelab #6 Users.png)
+![User accounts](ActiveDirectoryHomelab%20#6%20Users.png)
 
-![User Properties](ActiveDirectoryHomelab #7 User Properties.png)
+![User Properties](ActiveDirectoryHomelab%20#7%20User%20Properties.png)
 
-![Security Groups](ActiveDirectoryHomelab #8 Security Groups.png)
+![Security Groups](ActiveDirectoryHomelab%20#8%20Security%20Groups.png)
 
-![Adding User to Group](ActiveDirectoryHomelab #9 Adding Users to Security Group.png)
+![Adding User to Group](ActiveDirectoryHomelab%20#9%20Adding%20Users%20to%20Security%20Group.png)
 
-![Password reset](ActiveDirectoryHomelab #10 Resetting User Password.png)
+![Password reset](ActiveDirectoryHomelab%20#10%20Resetting%20User%20Password.png)
 
-![Disabling Account](ActiveDirectoryHomelab #11 Disabling Accounts.png)
+![Disabling Account](ActiveDirectoryHomelab%20#11%20Disabling%20Accounts.png)
 
-![Enabling Account](ActiveDirectoryHomelab #12 Enabling Accounts.png)
+![Enabling Account](ActiveDirectoryHomelab%20#12%20Enabling%20Accounts.png)
 
-![Viewing Events](ActiveDirectoryHomelab #13 Event Viewer.png)
+![Viewing Events](ActiveDirectoryHomelab%20#13%20Event%20Viewer.png)
 
 ## Takeaway
 I learned how to navigate the Active Directory environment and learned to how to conduct basic help desk tasks. 
