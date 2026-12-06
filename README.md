@@ -11,7 +11,7 @@ help desk tasks.
 - Practiced password resets, account disable/enable, and group changes
 
 ## Screenshots
-![VM Overview](Azure Virtual Machine Overview.png)
+![VM Overview](Azure%20Virtual Machine%20Overview.png)
 
 ![Local Server](ActiveDirectory Local Server#2.png)
 
