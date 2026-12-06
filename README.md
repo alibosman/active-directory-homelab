@@ -13,8 +13,7 @@ help desk tasks.
 ## Screenshots
 ![VM Overview](Azure%20Virtual%20Machine%20Overview.png)
 
-![Local Server](<img width="1902" height="1007" alt="ActiveDirectory Local Server #2" src="https://github.com/user-attachments/assets/eb773bd9-dc5c-4029-9c02-6a76f63c739b" />
-)
+![Local Server] ()
 
 ![Domain Name System](ActiveDirectoryHomelab%20#3%20DNS.png)
 
