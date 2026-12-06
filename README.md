@@ -12,17 +12,29 @@ help desk tasks.
 
 ## Screenshots
 ![VM Overview](Azure Virtual Machine Overview.png)
+
 ![Local Server](ActiveDirectory Local Server#2.png)
+
 ![Domain Name System](ActiveDirectoryHomelab #3 DNS.png)
+
 ![Forest](ActiveDirectoryHomelab #4 Forest.png)
+
 ![OU structure](ActiveDirectoryHomelab #5 OrganizationalUnit.png)
+
 ![User accounts](ActiveDirectoryHomelab #6 Users.png)
+
 ![User Properties](ActiveDirectoryHomelab #7 User Properties.png)
+
 ![Security Groups](ActiveDirectoryHomelab #8 Security Groups.png)
+
 ![Adding User to Group](ActiveDirectoryHomelab #9 Adding Users to Security Group.png)
+
 ![Password reset](ActiveDirectoryHomelab #10 Resetting User Password.png)
+
 ![Disabling Account](ActiveDirectoryHomelab #11 Disabling Accounts.png)
+
 ![Enabling Account](ActiveDirectoryHomelab #12 Enabling Accounts.png)
+
 ![Viewing Events](ActiveDirectoryHomelab #13 Event Viewer.png)
 
 ## Takeaway
