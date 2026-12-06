@@ -39,7 +39,7 @@ help desk tasks.
 
 **7. User Properties**
 
-![User Properties](ActiveDirectoryHomelab%20%237%20User%20Properties.png)
+![User Properties](ActiveDirectoryHomelab%20%237%20User%20Properties%20.png)
 
 **8. Security Groups**
 
