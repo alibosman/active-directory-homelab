@@ -10,32 +10,61 @@ help desk tasks.
 - Created Organizational Units, user accounts, and security groups
 - Practiced password resets, account disable/enable, and group changes
 
+
 ## Screenshots
+
+**1. Azure Virtual Machine Overview**
+
 ![VM Overview](Azure%20Virtual%20Machine%20Overview.png)
 
-![Local Server] ()
+**2. Active Directory Local Server**
 
-![Domain Name System](ActiveDirectoryHomelab%20#3%20DNS.png)
+![Local Server](ActiveDirectory%20Local%20Server%20%232.png)
 
-![Forest](ActiveDirectoryHomelab%20#4%20Forest.png)
+**3. Domain Name System (DNS)**
 
-![OU structure](ActiveDirectoryHomelab%20#5%20OrganizationalUnit.png)
+![Domain Name System](ActiveDirectoryHomelab%20%233%20DNS.png)
 
-![User accounts](ActiveDirectoryHomelab%20#6%20Users.png)
+**4. Active Directory Forest**
 
-![User Properties](ActiveDirectoryHomelab%20#7%20User%20Properties.png)
+![Forest](ActiveDirectoryHomelab%20%234%20Forest.png)
 
-![Security Groups](ActiveDirectoryHomelab%20#8%20Security%20Groups.png)
+**5. Organizational Unit (OU) Structure**
 
-![Adding User to Group](ActiveDirectoryHomelab%20#9%20Adding%20Users%20to%20Security%20Group.png)
+![OU Structure](ActiveDirectoryHomelab%20%235%20OrganizationalUnit.png)
 
-![Password reset](ActiveDirectoryHomelab%20#10%20Resetting%20User%20Password.png)
+**6. User Accounts**
 
-![Disabling Account](ActiveDirectoryHomelab%20#11%20Disabling%20Accounts.png)
+![User Accounts](ActiveDirectoryHomelab%20%236%20Users.png)
 
-![Enabling Account](ActiveDirectoryHomelab%20#12%20Enabling%20Accounts.png)
+**7. User Properties**
 
-![Viewing Events](ActiveDirectoryHomelab%20#13%20Event%20Viewer.png)
+![User Properties](ActiveDirectoryHomelab%20%237%20User%20Properties.png)
+
+**8. Security Groups**
+
+![Security Groups](ActiveDirectoryHomelab%20%238%20Security%20Groups.png)
+
+**9. Adding Users to Security Groups**
+
+![Adding User to Group](ActiveDirectoryHomelab%20%239%20Adding%20Users%20to%20Security%20Group.png)
+
+**10. Resetting User Passwords**
+
+![Password Reset](ActiveDirectoryHomelab%20%2310%20Resetting%20User%20Password.png)
+
+**11. Disabling User Accounts**
+
+![Disabling Account](ActiveDirectoryHomelab%20%2311%20Disabling%20Accounts.png)
+
+**12. Enabling User Accounts**
+
+![Enabling Account](ActiveDirectoryHomelab%20%2312%20Enabling%20Accounts.png)
+
+**13. Viewing Event Logs in Event Viewer**
+
+![Viewing Events](ActiveDirectoryHomelab%20%2313%20Event%20Viewer.png)
+
 
 ## Takeaway
 I learned how to navigate the Active Directory environment and learned to how to conduct basic help desk tasks. 
